@@ -15,12 +15,12 @@
     }
   },
   "generation_defaults": {
-    "temperature": 1.0,
-    "top_p": 1.0
+    "temperature": 1,
+    "top_p": 1
   },
   "glp": {
     "served_model_name": "deepseek-v4.1-flash-weightless",
-    "alpha": 2.0,
+    "alpha": 2,
     "repo": "msuiche/DeepSeek-V4.1-Flash-1017-abliterated-cyber-GLP-27-L11-37-a3.5",
     "revision": "4d570926e9dd4fa7247d126072c34e249c89abd7",
     "file": "glp.deepseek-v41-flash-1017-GLP-27-L11-37-a3.5.gguf",
@@ -33,7 +33,7 @@
   },
   "container": {
     "name": "spark-ds41f",
-    "image": "spark-ds41f:1126",
+    "image": "spark-ds41f:1126-rebuild-20261211",
     "expected_labels": {
       "local.spark-ds41f.vllm.tree": "f3783b0ec61851ba481f6a3a316d0a76d0e171d8",
       "local.spark-ds41f.nccl.tree": "6af10aa730a64fcee8781d62340a9c9184e79469",
