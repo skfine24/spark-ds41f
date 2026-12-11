@@ -1,0 +1,8 @@
+{
+  "base_commit": "dd8841721b1d2f1eab130fed662d130ac3878d9c",
+  "promoted_baseline": "2026-12-09-spark-ds41f-1209",
+  "image": "spark-ds41f:1209",
+  "image_id": "sha256:e44a0aec2a521bccc83ca06ebb8aacac7fe384c4bd287accfacb4e76c4d5a934",
+  "shape": "tp3-triangle",
+  "nodes_config": "config/nodes.json"
+}
